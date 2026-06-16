@@ -1,0 +1,287 @@
+*{
+    box-sizing:border-box;
+    font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+    }
+    
+    
+    body{
+    margin:0;
+    background:#f7f8fa;
+    color:#1f2937;
+    }
+    
+    
+    .layout{
+    display:flex;
+    height:100vh;
+    }
+    
+    
+    /* sidebar */
+    
+    .sidebar{
+    
+    width:260px;
+    
+    background:white;
+    
+    border-right:
+    1px solid #e5e7eb;
+    
+    padding:32px;
+    
+    }
+    
+    
+    .brand{
+    
+    font-size:24px;
+    
+    font-weight:700;
+    
+    margin-bottom:50px;
+    
+    }
+    
+    
+    nav{
+    
+    display:flex;
+    
+    flex-direction:column;
+    
+    gap:22px;
+    
+    }
+    
+    
+    nav span{
+    
+    color:#6b7280;
+    
+    cursor:pointer;
+    
+    }
+    
+    
+    nav .active{
+    
+    color:#111827;
+    
+    font-weight:600;
+    
+    }
+    
+    
+    
+    
+    .content{
+    
+    flex:1;
+    
+    padding:40px 55px;
+    
+    }
+    
+    
+    
+    header{
+    
+    display:flex;
+    
+    justify-content:space-between;
+    
+    align-items:center;
+    
+    }
+    
+    
+    
+    header h1{
+    
+    margin:0;
+    
+    font-size:32px;
+    
+    }
+    
+    
+    
+    header p{
+    
+    color:#6b7280;
+    
+    }
+    
+    
+    
+    .profile{
+    
+    text-align:right;
+    
+    }
+    
+    
+    
+    .profile span{
+    
+    display:block;
+    
+    color:#6b7280;
+    
+    font-size:14px;
+    
+    }
+    
+    
+    
+    /* card */
+    
+    
+    .session-card{
+    
+    margin-top:50px;
+    
+    background:white;
+    
+    border-radius:20px;
+    
+    padding:40px;
+    
+    display:flex;
+    
+    justify-content:space-between;
+    
+    align-items:center;
+    
+    
+    box-shadow:
+    0 15px 40px
+    rgba(0,0,0,.05);
+    
+    }
+    
+    
+    
+    .label{
+    
+    font-size:13px;
+    
+    color:#6b7280;
+    
+    }
+    
+    
+    
+    .session-card h2{
+    
+    font-size:28px;
+    
+    margin-bottom:10px;
+    
+    }
+    
+    
+    
+    .session-card p{
+    
+    color:#6b7280;
+    
+    }
+    
+    
+    
+    
+    .details{
+    
+    display:flex;
+    
+    gap:60px;
+    
+    margin-top:30px;
+    
+    }
+    
+    
+    
+    .details small{
+    
+    display:block;
+    
+    color:#6b7280;
+    
+    margin-bottom:8px;
+    
+    }
+    
+    
+    
+    button{
+    
+    background:#12372a;
+    
+    color:white;
+    
+    border:none;
+    
+    padding:16px 34px;
+    
+    border-radius:10px;
+    
+    font-size:16px;
+    
+    cursor:pointer;
+    
+    }
+    
+    
+    
+    /* stats */
+    
+    
+    .stats{
+    
+    display:grid;
+    
+    grid-template-columns:
+    repeat(3,1fr);
+    
+    gap:25px;
+    
+    margin-top:35px;
+    
+    }
+    
+    
+    
+    .stats div{
+    
+    background:white;
+    
+    padding:30px;
+    
+    border-radius:18px;
+    
+    }
+    
+    
+    
+    .stats h3{
+    
+    font-size:32px;
+    
+    margin:0;
+    
+    }
+    
+    
+    
+    .stats p{
+    
+    color:#6b7280;
+    
+    }
+    
